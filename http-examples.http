@@ -12,3 +12,14 @@ content-type: application/json
     "category": "courses",
     "price": 20
 }
+
+###
+
+POST http://localhost:8080/products
+content-type: application/json
+
+{
+    "name": "",
+    "category": "",
+    "price": -20
+}
